@@ -1,0 +1,12 @@
+name = "tmdb"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# 绑定自定义域名（zone 需托管在同一 Cloudflare 账号）
+routes = [
+  { pattern = "tmdb.centron.top", custom_domain = true }
+]
+
+[observability]
+enabled = true

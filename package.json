@@ -1,0 +1,14 @@
+{
+  "name": "cloudtmdb",
+  "version": "1.0.0",
+  "description": "完美代理 TMDB API与图片 CDN 的 Cloudflare Workers",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.110.0"
+  }
+}
